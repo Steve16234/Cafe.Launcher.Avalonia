@@ -71,6 +71,20 @@ pwsh ./verify.ps1
 
 更多开发脚本（`dev.ps1`、`coverage.ps1`）及 NuGet 锁文件规范请查阅 [本地开发与测试指南](docs/dev/development.md)。
 
+## 本 Fork 的上游贡献状态（2027-01-02）
+
+根据上游 [PR #63 的审查意见](https://github.com/bluearchive-cafe/Cafe.Launcher.Avalonia/pull/63#issuecomment-8305081295)，原综合 PR 已关闭且未合并。本轮功能开发暂停；已准备的独立改动保留在相应分支，供后续审查。此处记录的是本 Fork 的贡献计划，不代表功能已经进入上游正式版本。
+
+| 功能 | 当前状态 |
+| --- | --- |
+| 游戏目录迁移 | [独立分支](https://github.com/Steve16234/Cafe.Launcher.Avalonia/tree/feature/verified-game-migration)已准备，针对重复读盘、零字节进度和文件大小格式进行了改进。 |
+| 窗口化启动 | [独立分支](https://github.com/Steve16234/Cafe.Launcher.Avalonia/tree/feature/native-window-preference)已准备，保留默认跟随游戏、原比例选项及最小化重试机制。 |
+| 活动日历 | 暂停继续开发及上游提交。第三方数据源的长期稳定性尚需确认，后续应先统一数据源、Core 服务分层及本地时区策略。 |
+| 维护倒计时 | 暂停继续开发及上游提交。应优先使用可靠的结构化官方数据，避免依赖易失效的公告正则，并明确时区和数据不可用时的行为。 |
+| 系统级维护通知 | 不再向上游提交。维护者明确认为其跨平台系统集成与长期维护成本超出当前项目范围。 |
+
+已有 Fork 代码与历史保留，不因暂停而删除。后续如恢复贡献，应基于最新上游 `main`，按独立功能提交 PR，并保持资源文件原有 UTF-8（无 BOM）编码及格式。
+
 ## 反馈与社区
 
 - **Bug 反馈与功能建议**：请前往 [GitHub Issues](https://github.com/bluearchive-cafe/Cafe.Launcher.Avalonia/issues) 并按模板提交。
